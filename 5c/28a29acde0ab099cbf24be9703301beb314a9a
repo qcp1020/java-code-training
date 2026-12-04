@@ -1,0 +1,28 @@
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.0.8",
+  "base_commit_sha": "5c28a29acde0ab099cbf24be9703301beb314a9a",
+  "prompts": {},
+  "commit_stats": {
+    "git_diff_added_lines": 67,
+    "git_diff_deleted_lines": 0,
+    "ai_additions": 0,
+    "ai_accepted": 0,
+    "BYMC": 67,
+    "mixed_additions": 0,
+    "BYAC": 0,
+    "BYRC": 0,
+    "per_file": {
+      "src/main/java/qinchenpu/nowcoder/BISHI/BISHI42.java": {
+        "BYMC": [
+          "1-67"
+        ],
+        "BYAC": [],
+        "BYRC": []
+      }
+    }
+  },
+  "commit_timestamp": 1796351316,
+  "requirement_id": ""
+}
